@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Vinz Movie - Naruto</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <header class="header">
+        <div class="header-container">
+            <div class="logo-box">
+                <img src="LOGO_VINZ_EFFECT.png" alt="logo" class="logo-img" />
+                <h1 class="logo-text"><span>Vinz Movie.</h1>
+            </div>
+
+            <nav class="nav-menu">
+                <a href="#hero" class="active">Home</a>
+                <a href="#trending">Trending</a>
+                <a href="#all-series">All Series</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero" id="hero">
+            <div class="hero-text">
+                <h1>NARUTO & BORUTO:<br /><span>ANIME UNIVERSE</span></h1>
+                <p>Jelajahi informasi lengkap mengenai serial, episode, dan karakter dari dunia Naruto dan Boruto.</p>
+                <a href="#trending" class="lanjut-btn">▶ Lanjut Lihat</a>
+            </div>
+            <div class="hero-image">
+                <img src="naruto.jpg" alt="Naruto Poster" />
+                <img src="boruto.jpg" alt="Naruto Poster" />
+            </div>
+        </section>
+
+        <section class="trending" id="trending">
+            <h2>🔥 Top 3 Trending</h2>
+            <div id="topTrending" class="top-trending"></div>
+        </section>
+
+        <section class="all-series" id="all-series">
+            <h2>📺 All Series</h2>
+            <div id="movieGrid" class="movie-grid"></div>
+        </section>
+    </main>
+
+    <div id="detailPopup" class="detail-popup" aria-hidden="true">
+        <div class="detail-box" role="dialog" aria-modal="true" aria-labelledby="detailTitle">
+            <button id="detailClose" class="detail-close" aria-label="Close detail"></button>
+             <img id="detailPoster" src="" alt="Poster" />
+
+            <div class="detail-content">
+                <h1 id="detailTitle"></h1>
+                <p id="detailDesc" class="detail-description"></p>
+                <div id="detailMeta" class="detail-meta"></div>
+                <button class="back-btn" id="backBtn">BACK</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
